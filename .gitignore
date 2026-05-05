@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+ml_env/
+venv/
+env/
+
+# Model weights (large — retrain on target machine)
+saved_model/
+
+# Training data (may contain sensitive documents)
+data/
+
+# HuggingFace cache
+.cache/
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
